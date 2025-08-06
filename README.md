@@ -1,4 +1,4 @@
-# LawyerTask-API - Gerencie suas tarefas jurídicas
+# LawyerTask - Gerencie suas tarefas jurídicas
 
 <br>
 <img width="1560" height="800" alt="Group 45 1" src="https://github.com/user-attachments/assets/06413093-438d-4f17-b70e-ed12807bf3c6" />
@@ -10,8 +10,11 @@
 ### 💻 [Front-End: Repositório Github](https://github.com/davidfndss/lawyer-task-front)
 ### 🖥️ [Back-End: Repositório Github](https://github.com/davidfndss/lawyer-task-api)
 
+<br>
 
 Este documento guia o setup local do projeto **LawyerTask API & Web** com NestJS & Prisma ORM.
+<br>
+Caso queira saber sobre o desafio técnico proposto, estará no arquivo `CHALLENGE.md`
 
 <br>
 
@@ -213,7 +216,7 @@ Para dúvidas técnicas consulte a documentação oficial dos frameworks e bibli
 ![Node js](https://img.shields.io/badge/node.js-%234ea94b.svg?style=for-the-badge&logo=node.js&logoColor=white)&nbsp;
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)&nbsp;
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)&nbsp;
-![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=fff)&nbsp;
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=fff)&nbsp;
 ![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=white)&nbsp;
 ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white)&nbsp;
 ![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white)&nbsp;
